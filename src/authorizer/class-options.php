@@ -425,14 +425,14 @@ class Options extends Singleton {
 		}
 		if ( ! array_key_exists( 'access_email_approved_users_subject', $auth_settings ) ) {
 			$auth_settings['access_email_approved_users_subject'] = sprintf(
-				/* TRANSLATORS: %s: Shortcode for name of site */
+				/* translators: %s: Shortcode for name of site */
 				__( 'Welcome to %s!', 'authorizer' ),
 				'[site_name]'
 			);
 		}
 		if ( ! array_key_exists( 'access_email_approved_users_body', $auth_settings ) ) {
 			$auth_settings['access_email_approved_users_body'] = sprintf(
-				/* TRANSLATORS: 1: Shortcode for user email 2: Shortcode for site name 3: Shortcode for site URL */
+				/* translators: 1: Shortcode for user email 2: Shortcode for site name 3: Shortcode for site URL */
 				__( "Hello %1\$s,\nWelcome to %2\$s! You now have access to all content on the site. Please visit us here:\n%3\$s\n", 'authorizer' ),
 				'[user_email]',
 				'[site_name]',

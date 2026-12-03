@@ -81,7 +81,7 @@ class Google extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses_post(
 					sprintf(
-						/* TRANSLATORS: %s: filter name */
+						/* translators: %s: filter name */
 						__( 'This setting is not editable since it has been defined in the %s filter.', 'authorizer' ),
 						'<code>authorizer_google_client_id</code>'
 					)
@@ -97,7 +97,7 @@ class Google extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses_post(
 					sprintf(
-						/* TRANSLATORS: %s: defined constant name */
+						/* translators: %s: defined constant name */
 						__( 'This setting is not editable since it has been defined in wp-config.php via %s', 'authorizer' ),
 						"<code>define( 'AUTHORIZER_GOOGLE_CLIENT_ID', '...' );</code>"
 					)
@@ -135,7 +135,7 @@ class Google extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses_post(
 					sprintf(
-						/* TRANSLATORS: %s: filter name */
+						/* translators: %s: filter name */
 						__( 'This setting is not editable since it has been defined in the %s filter.', 'authorizer' ),
 						'<code>authorizer_google_client_secret</code>'
 					)
@@ -151,7 +151,7 @@ class Google extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses_post(
 					sprintf(
-						/* TRANSLATORS: %s: defined constant name */
+						/* translators: %s: defined constant name */
 						__( 'This setting is not editable since it has been defined in wp-config.php via %s', 'authorizer' ),
 						"<code>define( 'AUTHORIZER_GOOGLE_CLIENT_SECRET', '...' );</code>"
 					)

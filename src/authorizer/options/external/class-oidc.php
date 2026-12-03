@@ -61,7 +61,7 @@ class Oidc extends \Authorizer\Singleton {
 					<option value="<?php echo esc_attr( $server_num ); ?>" <?php selected( $auth_settings_option, strval( $server_num ) ); ?>>
 						<?php
 						echo esc_html( sprintf(
-							/* TRANSLATORS: OIDC server number */
+							/* translators: OIDC server number */
 							__( 'Immediately redirect to OIDC server #%s', 'authorizer' ),
 							strval( $server_num )
 						) );
@@ -184,7 +184,7 @@ class Oidc extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses_post(
 					sprintf(
-						/* TRANSLATORS: %s: filter name */
+						/* translators: %s: filter name */
 						__( 'This setting is not editable since it has been defined in the %s filter.', 'authorizer' ),
 						'<code>authorizer_oidc_client_id</code>'
 					)
@@ -200,7 +200,7 @@ class Oidc extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses_post(
 					sprintf(
-						/* TRANSLATORS: %s: defined constant name */
+						/* translators: %s: defined constant name */
 						__( 'This setting is not editable since it has been defined in wp-config.php via %s', 'authorizer' ),
 						"<code>define( 'AUTHORIZER_OIDC_CLIENT_ID', '...' );</code>"
 					)
@@ -242,7 +242,7 @@ class Oidc extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses_post(
 					sprintf(
-						/* TRANSLATORS: %s: filter name */
+						/* translators: %s: filter name */
 						__( 'This setting is not editable since it has been defined in the %s filter.', 'authorizer' ),
 						'<code>authorizer_oidc_client_secret</code>'
 					)
@@ -258,7 +258,7 @@ class Oidc extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses_post(
 					sprintf(
-						/* TRANSLATORS: %s: defined constant name */
+						/* translators: %s: defined constant name */
 						__( 'This setting is not editable since it has been defined in wp-config.php via %s', 'authorizer' ),
 						"<code>define( 'AUTHORIZER_OIDC_CLIENT_SECRET', '...' );</code>"
 					)
@@ -558,7 +558,7 @@ class Oidc extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses_post(
 					sprintf(
-						/* TRANSLATORS: %s: filter name */
+						/* translators: %s: filter name */
 						__( 'This setting is not editable since it has been defined in the %s filter.', 'authorizer' ),
 						'<code>authorizer_oidc' . $suffix . '_dangerously_skip_email_verification</code>'
 					)
@@ -574,7 +574,7 @@ class Oidc extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses_post(
 					sprintf(
-						/* TRANSLATORS: %s: defined constant name */
+						/* translators: %s: defined constant name */
 						__( 'This setting is not editable since it has been defined in wp-config.php via %s', 'authorizer' ),
 						"<code>define( 'AUTHORIZER_OIDC" . $suffix . "_DANGEROUSLY_SKIP_EMAIL_VERIFICATION', '...' );</code>"
 					)

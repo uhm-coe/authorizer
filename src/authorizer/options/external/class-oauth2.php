@@ -88,7 +88,7 @@ class OAuth2 extends \Authorizer\Singleton {
 					<option value="<?php echo esc_attr( $server_num ); ?>" <?php selected( $auth_settings_option, strval( $server_num ) ); ?>>
 						<?php
 						echo esc_html( sprintf(
-							/* TRANSLATORS: OAuth2 server number */
+							/* translators: OAuth2 server number */
 							__( 'Immediately redirect to OAuth2 server #%s', 'authorizer' ),
 							strval( $server_num )
 						) );
@@ -223,7 +223,7 @@ class OAuth2 extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses_post(
 					sprintf(
-						/* TRANSLATORS: %s: filter name */
+						/* translators: %s: filter name */
 						__( 'This setting is not editable since it has been defined in the %s filter.', 'authorizer' ),
 						'<code>authorizer_oauth2_client_id</code>'
 					)
@@ -239,7 +239,7 @@ class OAuth2 extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses_post(
 					sprintf(
-						/* TRANSLATORS: %s: defined constant name */
+						/* translators: %s: defined constant name */
 						__( 'This setting is not editable since it has been defined in wp-config.php via %s', 'authorizer' ),
 						"<code>define( 'AUTHORIZER_OAUTH2_CLIENT_ID', '...' );</code>"
 					)
@@ -279,7 +279,7 @@ class OAuth2 extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses_post(
 					sprintf(
-						/* TRANSLATORS: %s: filter name */
+						/* translators: %s: filter name */
 						__( 'This setting is not editable since it has been defined in the %s filter.', 'authorizer' ),
 						'<code>authorizer_oauth2_client_secret</code>'
 					)
@@ -295,7 +295,7 @@ class OAuth2 extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses_post(
 					sprintf(
-						/* TRANSLATORS: %s: defined constant name */
+						/* translators: %s: defined constant name */
 						__( 'This setting is not editable since it has been defined in wp-config.php via %s', 'authorizer' ),
 						"<code>define( 'AUTHORIZER_OAUTH2_CLIENT_SECRET', '...' );</code>"
 					)
@@ -587,7 +587,7 @@ class OAuth2 extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses_post(
 					sprintf(
-						/* TRANSLATORS: %s: filter name */
+						/* translators: %s: filter name */
 						__( 'This setting is not editable since it has been defined in the %s filter.', 'authorizer' ),
 						'<code>authorizer_oauth2' . $suffix . '_dangerously_skip_email_verification</code>'
 					)
@@ -603,7 +603,7 @@ class OAuth2 extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses_post(
 					sprintf(
-						/* TRANSLATORS: %s: defined constant name */
+						/* translators: %s: defined constant name */
 						__( 'This setting is not editable since it has been defined in wp-config.php via %s', 'authorizer' ),
 						"<code>define( 'AUTHORIZER_OAUTH2" . $suffix . "_DANGEROUSLY_SKIP_EMAIL_VERIFICATION', '...' );</code>"
 					)

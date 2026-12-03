@@ -108,7 +108,7 @@ class Authentication extends Singleton {
 			return new \WP_Error(
 				'empty_password',
 				sprintf(
-					/* TRANSLATORS: 1: username 2: duration of lockout in seconds 3: duration of lockout as a phrase 4: lost password URL */
+					/* translators: 1: username 2: duration of lockout in seconds 3: duration of lockout as a phrase 4: lost password URL */
 					__( '<strong>ERROR</strong>: There have been too many invalid login attempts for the username <strong>%1$s</strong>. Please wait <strong id="seconds_remaining" data-seconds="%2$s">%3$s</strong> before trying again. <a href="%4$s" title="Password Lost and Found">Lost your password</a>?', 'authorizer' ),
 					$username,
 					$seconds_remaining_long_lockout,
@@ -126,7 +126,7 @@ class Authentication extends Singleton {
 			return new \WP_Error(
 				'empty_password',
 				sprintf(
-					/* TRANSLATORS: 1: username 2: duration of lockout in seconds 3: duration of lockout as a phrase 4: lost password URL */
+					/* translators: 1: username 2: duration of lockout in seconds 3: duration of lockout as a phrase 4: lost password URL */
 					__( '<strong>ERROR</strong>: There have been too many invalid login attempts for the username <strong>%1$s</strong>. Please wait <strong id="seconds_remaining" data-seconds="%2$s">%3$s</strong> before trying again. <a href="%4$s" title="Password Lost and Found">Lost your password</a>?', 'authorizer' ),
 					$username,
 					$seconds_remaining_short_lockout,
@@ -890,7 +890,7 @@ class Authentication extends Singleton {
 							$email,
 							__( 'Action required: Verify your email address', 'authorizer' ),
 							sprintf(
-								/* TRANSLATORS: 1: Name of site 2: Site URL 3: Verification URL */
+								/* translators: 1: Name of site 2: Site URL 3: Verification URL */
 								__( "Someone (hopefully you) signed into the website at:\n\n%1\$s\n%2\$s\n\nIf this was you, please visit the following link to verify your email and finish signing in:\n%3\$s\n\nIf you did not just attempt to sign in, do not click this link; someone may be trying to access your account.\n", 'authorizer' ),
 								get_bloginfo( 'name' ),
 								get_bloginfo( 'url' ),
@@ -901,7 +901,7 @@ class Authentication extends Singleton {
 						return new \WP_Error(
 							'oauth2_pending_verification',
 							sprintf(
-								/* TRANSLATORS: Email */
+								/* translators: Email */
 								__( '<strong>Email verification required</strong>: Please check your inbox (%s) for a verification email and click the link to finish signing in.', 'authorizer' ),
 								$email
 							)
@@ -1107,7 +1107,7 @@ class Authentication extends Singleton {
 							$email,
 							__( 'Action required: Verify your email address', 'authorizer' ),
 							sprintf(
-								/* TRANSLATORS: 1: Name of site 2: Site URL 3: Verification URL */
+								/* translators: 1: Name of site 2: Site URL 3: Verification URL */
 								__( "Someone (hopefully you) signed into the website at:\n\n%1\$s\n%2\$s\n\nIf this was you, please visit the following link to verify your email and finish signing in:\n%3\$s\n\nIf you did not just attempt to sign in, do not click this link; someone may be trying to access your account.\n", 'authorizer' ),
 								get_bloginfo( 'name' ),
 								get_bloginfo( 'url' ),
@@ -1118,7 +1118,7 @@ class Authentication extends Singleton {
 						return new \WP_Error(
 							'oauth2_pending_verification',
 							sprintf(
-								/* TRANSLATORS: Email */
+								/* translators: Email */
 								__( '<strong>Email verification required</strong>: Please check your inbox (%s) for a verification email and click the link to finish signing in.', 'authorizer' ),
 								$email
 							)
@@ -1539,7 +1539,7 @@ class Authentication extends Singleton {
 							$email,
 							__( 'Action required: Verify your email address', 'authorizer' ),
 							sprintf(
-								/* TRANSLATORS: 1: Name of site 2: Site URL 3: Verification URL */
+								/* translators: 1: Name of site 2: Site URL 3: Verification URL */
 								__( "Someone (hopefully you) signed into the website at:\n\n%1\$s\n%2\$s\n\nIf this was you, please visit the following link to verify your email and finish signing in:\n%3\$s\n\nIf you did not just attempt to sign in, do not click this link; someone may be trying to access your account.\n", 'authorizer' ),
 								get_bloginfo( 'name' ),
 								get_bloginfo( 'url' ),
@@ -1550,7 +1550,7 @@ class Authentication extends Singleton {
 						return new \WP_Error(
 							'oidc_pending_verification',
 							sprintf(
-								/* TRANSLATORS: Email */
+								/* translators: Email */
 								__( '<strong>Email verification required</strong>: Please check your inbox (%s) for a verification email and click the link to finish signing in.', 'authorizer' ),
 								$email
 							)
@@ -1988,7 +1988,7 @@ class Authentication extends Singleton {
 		// Initialize debug array if a variable was passed in.
 		if ( ! is_null( $debug ) ) {
 			$debug = array(
-				/* TRANSLATORS: Current time */
+				/* translators: Current time */
 				sprintf( __( '[%s] Attempting to authenticate via LDAP.', 'authorizer' ), wp_date( get_option( 'time_format' ) ) ),
 			);
 		}
@@ -2101,7 +2101,7 @@ class Authentication extends Singleton {
 			// Fail if invalid host is specified.
 			if ( false === $parsed_host ) {
 				if ( is_array( $debug ) ) {
-					/* TRANSLATORS: LDAP Host */
+					/* translators: LDAP Host */
 					$debug[] = sprintf( __( 'Warning: could not parse host %s with wp_parse_url().', 'authorizer' ), $ldap_host );
 				}
 				continue;
@@ -2127,7 +2127,7 @@ class Authentication extends Singleton {
 			// Fail if we don't have a plausible LDAP URI.
 			if ( false === $ldap ) {
 				if ( is_array( $debug ) ) {
-					/* TRANSLATORS: LDAP Host */
+					/* translators: LDAP Host */
 					$debug[] = sprintf( __( 'Warning: syntax check failed on host %s in ldap_connect().', 'authorizer' ), $ldap_host );
 				}
 				continue;
@@ -2138,7 +2138,7 @@ class Authentication extends Singleton {
 				// phpcs:ignore WordPress.PHP.NoSilencedErrors.Discouraged
 				if ( ! @ldap_start_tls( $ldap ) ) {
 					if ( is_array( $debug ) ) {
-						/* TRANSLATORS: LDAP Host */
+						/* translators: LDAP Host */
 						$debug[] = sprintf( __( 'Warning: unable to start TLS on host %s:', 'authorizer' ), $ldap_host );
 						$debug[] = ldap_error( $ldap );
 					}
@@ -2192,7 +2192,7 @@ class Authentication extends Singleton {
 					$bind_password = $password;
 
 					if ( is_array( $debug ) ) {
-						/* TRANSLATORS: LDAP User DN */
+						/* translators: LDAP User DN */
 						$debug[] = sprintf( __( 'Performing bind as user logging in: %s.', 'authorizer' ), $bind_rdn );
 					}
 				}
@@ -2202,7 +2202,7 @@ class Authentication extends Singleton {
 			$result = @ldap_bind( $ldap, $bind_rdn, stripslashes( $bind_password ) ); // phpcs:ignore
 			if ( ! $result ) {
 				if ( is_array( $debug ) ) {
-					/* TRANSLATORS: LDAP Host */
+					/* translators: LDAP Host */
 					$debug[] = sprintf( __( 'Warning: unable to bind on host %1$s using directory user:', 'authorizer' ), $ldap_host );
 					$debug[] = ldap_error( $ldap );
 				}
@@ -2216,7 +2216,7 @@ class Authentication extends Singleton {
 					$result = @ldap_bind( $ldap, $bind_user_dn, stripslashes( $password ) ); // phpcs:ignore
 					if ( $result ) {
 						if ( is_array( $debug ) ) {
-							/* TRANSLATORS: LDAP User DN */
+							/* translators: LDAP User DN */
 							$debug[] = sprintf( __( 'Successful bind using LDAP user DN %s instead of directory user.', 'authorizer' ), $bind_user_dn );
 						}
 
@@ -2226,7 +2226,7 @@ class Authentication extends Singleton {
 
 				if ( ! $result ) {
 					if ( is_array( $debug ) ) {
-						/* TRANSLATORS: LDAP User */
+						/* translators: LDAP User */
 						$debug[] = sprintf( __( 'Failed: password incorrect for LDAP user %s.', 'authorizer' ), $username );
 						$debug[] = ldap_error( $ldap );
 					}
@@ -2239,7 +2239,7 @@ class Authentication extends Singleton {
 			// If we've reached this, we have a valid ldap connection and bind.
 			$ldap_valid = true;
 			if ( is_array( $debug ) ) {
-				/* TRANSLATORS: LDAP Host */
+				/* translators: LDAP Host */
 				$debug[] = sprintf( __( 'Connected to LDAP host %s.', 'authorizer' ), $ldap_host );
 			}
 			break;
@@ -2308,7 +2308,7 @@ class Authentication extends Singleton {
 		$search_filter = apply_filters( 'authorizer_ldap_search_filter', $search_filter, $auth_settings['ldap_uid'], $username );
 
 		if ( is_array( $debug ) ) {
-			/* TRANSLATORS: LDAP search filter */
+			/* translators: LDAP search filter */
 			$debug[] = sprintf( __( 'Using LDAP search filter: %s', 'authorizer' ), $search_filter );
 		}
 
@@ -2323,12 +2323,12 @@ class Authentication extends Singleton {
 			$ldap_entries = empty( $ldap_search ) ? array( 'count' => 0 ) : ldap_get_entries( $ldap, $ldap_search );
 			if ( $ldap_entries['count'] > 0 ) {
 				if ( is_array( $debug ) ) {
-					/* TRANSLATORS: 1: LDAP user 2: LDAP search base */
+					/* translators: 1: LDAP user 2: LDAP search base */
 					$debug[] = sprintf( __( 'Found user %1$s in search base: %2$s', 'authorizer' ), $username, $search_base );
 				}
 				break;
 			} elseif ( is_array( $debug ) ) {
-				/* TRANSLATORS: 1: LDAP user 2: LDAP search base */
+				/* translators: 1: LDAP user 2: LDAP search base */
 				$debug[] = sprintf( __( 'Failed to find user %1$s in %2$s. Trying next search base.', 'authorizer' ), $username, $search_base );
 			}
 		}
@@ -2336,7 +2336,7 @@ class Authentication extends Singleton {
 		// If we didn't find any users in ldap, fall back to WordPress authentication.
 		if ( $ldap_entries['count'] < 1 ) {
 			if ( is_array( $debug ) ) {
-				/* TRANSLATORS: LDAP User */
+				/* translators: LDAP User */
 				$debug[] = sprintf( __( 'Failed: no LDAP user %s found.', 'authorizer' ), $username );
 			}
 			return null;
@@ -2373,7 +2373,7 @@ class Authentication extends Singleton {
 		$result = @ldap_bind( $ldap, $ldap_user_dn, stripslashes( $password ) ); // phpcs:ignore
 		if ( ! $result ) {
 			if ( is_array( $debug ) ) {
-				/* TRANSLATORS: LDAP User */
+				/* translators: LDAP User */
 				$debug[] = sprintf( __( 'Failed: password incorrect for LDAP user %s.', 'authorizer' ), $username );
 			}
 			// We have a real ldap user, but an invalid password. Pass
@@ -2392,7 +2392,7 @@ class Authentication extends Singleton {
 		}
 
 		if ( is_array( $debug ) ) {
-			/* TRANSLATORS: 1: Current time 2: LDAP User 3: LDAP user email */
+			/* translators: 1: Current time 2: LDAP User 3: LDAP user email */
 			$debug[] = sprintf( __( '[%1$s] Successfully authenticated user %2$s (%3$s) via LDAP.', 'authorizer' ), wp_date( get_option( 'time_format' ) ), $username, $externally_authenticated_email );
 		}
 

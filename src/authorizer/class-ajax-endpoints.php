@@ -415,7 +415,7 @@ class Ajax_Endpoints extends Singleton {
 			'success'          => $success,
 			'message'          => $message,
 			'html'             => ob_get_clean(),
-			/* TRANSLATORS: %s: number of users */
+			/* translators: %s: number of users */
 			'total_users_html' => sprintf( _n( '%s user', '%s users', $total_users, 'authorizer' ), number_format_i18n( $total_users ) ),
 			'total_pages_html' => number_format_i18n( $total_pages ),
 			'total_pages'      => $total_pages,

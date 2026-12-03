@@ -143,7 +143,7 @@ class Public_Access extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses_post(
 					sprintf(
-						/* TRANSLATORS: %s: filter name */
+						/* translators: %s: filter name */
 						__( 'This setting is not editable since it has been defined in the %s filter.', 'authorizer' ),
 						'<code>authorizer_message_anonymous_users</code>'
 					)
@@ -159,7 +159,7 @@ class Public_Access extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses_post(
 					sprintf(
-						/* TRANSLATORS: %s: defined constant name */
+						/* translators: %s: defined constant name */
 						__( 'This setting is not editable since it has been defined in wp-config.php via %s', 'authorizer' ),
 						"<code>define( 'AUTHORIZER_MESSAGE_ANONYMOUS_USERS', '...' );</code>"
 					)

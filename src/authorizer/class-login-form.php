@@ -259,7 +259,7 @@ function signInCallback( credentialResponse ) { // jshint ignore:line
 						<?php
 						echo esc_html(
 							sprintf(
-								/* TRANSLATORS: %s: Custom OAuth2 label from authorizer options */
+								/* translators: %s: Custom external provider label from authorizer options */
 								__( 'Sign in with %s', 'authorizer' ),
 								$auth_settings['oauth2_custom_label']
 							)
@@ -283,7 +283,7 @@ function signInCallback( credentialResponse ) { // jshint ignore:line
 								<?php
 								echo esc_html(
 									sprintf(
-										/* TRANSLATORS: %s: Custom OAuth2 label from authorizer options */
+										/* translators: %s: Custom external provider label from authorizer options */
 										__( 'Sign in with %s', 'authorizer' ),
 										$auth_settings[ 'oauth2_custom_label_' . $i ]
 									)
@@ -302,7 +302,7 @@ function signInCallback( credentialResponse ) { // jshint ignore:line
 						<?php
 						echo esc_html(
 							sprintf(
-								/* TRANSLATORS: %s: Custom OIDC label from authorizer options */
+								/* translators: %s: Custom external provider label from authorizer options */
 								__( 'Sign in with %s', 'authorizer' ),
 								$auth_settings['oidc_custom_label']
 							)
@@ -326,7 +326,7 @@ function signInCallback( credentialResponse ) { // jshint ignore:line
 								<?php
 								echo esc_html(
 									sprintf(
-										/* TRANSLATORS: %s: Custom OIDC label from authorizer options */
+										/* translators: %s: Custom external provider label from authorizer options */
 										__( 'Sign in with %s', 'authorizer' ),
 										$auth_settings[ 'oidc_custom_label_' . $i ]
 									)
@@ -345,7 +345,7 @@ function signInCallback( credentialResponse ) { // jshint ignore:line
 						<?php
 						echo esc_html(
 							sprintf(
-								/* TRANSLATORS: %s: Custom CAS label from authorizer options */
+								/* translators: %s: Custom external provider label from authorizer options */
 								__( 'Sign in with %s', 'authorizer' ),
 								$auth_settings['cas_custom_label']
 							)
@@ -369,7 +369,7 @@ function signInCallback( credentialResponse ) { // jshint ignore:line
 								<?php
 								echo esc_html(
 									sprintf(
-										/* TRANSLATORS: %s: Custom CAS label from authorizer options */
+										/* translators: %s: Custom external provider label from authorizer options */
 										__( 'Sign in with %s', 'authorizer' ),
 										$auth_settings[ 'cas_custom_label_' . $i ]
 									)
@@ -633,10 +633,10 @@ function signInCallback( credentialResponse ) { // jshint ignore:line
 			$lockout_length_in_seconds = $num_attempts >= $num_attempts_long_lockout ? absint( $lockouts['duration_2'] ) * 60 : absint( $lockouts['duration_1'] ) * 60;
 
 			if ( false !== $user ) {
-				/* TRANSLATORS: 1: duration of lockout 2: username 3: ordinal number of invalid attempts */
+				/* translators: 1: duration of lockout 2: username 3: ordinal number of invalid attempts */
 				$lockout_log_message = __( 'Authorizer lockout triggered for %1$s on user %2$s after the %3$s invalid attempt.', 'authorizer' );
 			} else {
-				/* TRANSLATORS: 1: duration of lockout 2: username 3: ordinal number of invalid attempts */
+				/* translators: 1: duration of lockout 2: username 3: ordinal number of invalid attempts */
 				$lockout_log_message = __( 'Authorizer lockout triggered for %1$s on all non-existent user names after the %3$s invalid attempt (triggered by non-existent user name: %2$s).', 'authorizer' );
 			}
 

@@ -309,7 +309,7 @@ class Access_Lists extends \Authorizer\Singleton {
 			$total_pages = 1;
 		}
 
-		/* TRANSLATORS: %s: number of users */
+		/* translators: %s: number of users */
 		$output = ' <span class="displaying-num">' . sprintf( _n( '%s user', '%s users', $total_users, 'authorizer' ), number_format_i18n( $total_users ) ) . '</span>';
 
 		$disable_first = $current_page <= 1;
@@ -361,9 +361,9 @@ class Access_Lists extends \Authorizer\Singleton {
 				strlen( $total_pages )
 			);
 		}
-		/* TRANSLATORS: %s: number of pages */
+		/* translators: %s: number of pages */
 		$html_total_pages = sprintf( "<span class='total-pages'>%s</span>", number_format_i18n( $total_pages ) );
-		/* TRANSLATORS: 1: number of current page 2: number of total pages */
+		/* translators: 1: number of current page 2: number of total pages */
 		$page_links[] = $total_pages_before . sprintf( _x( '%1$s of %2$s', 'paging', 'authorizer' ), $html_current_page, $html_total_pages ) . $total_pages_after;
 
 		if ( $disable_next ) {

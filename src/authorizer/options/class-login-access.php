@@ -144,7 +144,7 @@ class Login_Access extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses_post(
 					sprintf(
-						/* TRANSLATORS: %s: filter name */
+						/* translators: %s: filter name */
 						__( 'This setting is not editable since it has been defined in the %s filter.', 'authorizer' ),
 						'<code>authorizer_login_message_pending_users</code>'
 					)
@@ -160,7 +160,7 @@ class Login_Access extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses_post(
 					sprintf(
-						/* TRANSLATORS: %s: defined constant name */
+						/* translators: %s: defined constant name */
 						__( 'This setting is not editable since it has been defined in wp-config.php via %s', 'authorizer' ),
 						"<code>define( 'AUTHORIZER_LOGIN_MESSAGE_PENDING_USERS', '...' );</code>"
 					)
@@ -206,7 +206,7 @@ class Login_Access extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses_post(
 					sprintf(
-						/* TRANSLATORS: %s: filter name */
+						/* translators: %s: filter name */
 						__( 'This setting is not editable since it has been defined in the %s filter.', 'authorizer' ),
 						'<code>authorizer_login_message_blocked_users</code>'
 					)
@@ -222,7 +222,7 @@ class Login_Access extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses_post(
 					sprintf(
-						/* TRANSLATORS: %s: defined constant name */
+						/* translators: %s: defined constant name */
 						__( 'This setting is not editable since it has been defined in wp-config.php via %s', 'authorizer' ),
 						"<code>define( 'AUTHORIZER_LOGIN_MESSAGE_BLOCKED_USERS', '...' );</code>"
 					)
@@ -287,7 +287,7 @@ class Login_Access extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses_post(
 					sprintf(
-						/* TRANSLATORS: %s: filter name */
+						/* translators: %s: filter name */
 						__( 'This setting is not editable since it has been defined in the %s filter.', 'authorizer' ),
 						'<code>authorizer_email_approved_users_subject</code>'
 					)
@@ -303,7 +303,7 @@ class Login_Access extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses_post(
 					sprintf(
-						/* TRANSLATORS: %s: defined constant name */
+						/* translators: %s: defined constant name */
 						__( 'This setting is not editable since it has been defined in wp-config.php via %s', 'authorizer' ),
 						"<code>define( 'AUTHORIZER_EMAIL_APPROVED_USERS_SUBJECT', '...' );</code>"
 					)
@@ -340,7 +340,7 @@ class Login_Access extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses_post(
 					sprintf(
-						/* TRANSLATORS: %s: filter name */
+						/* translators: %s: filter name */
 						__( 'This setting is not editable since it has been defined in the %s filter.', 'authorizer' ),
 						'<code>authorizer_email_approved_users_body</code>'
 					)
@@ -356,7 +356,7 @@ class Login_Access extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses_post(
 					sprintf(
-						/* TRANSLATORS: %s: defined constant name */
+						/* translators: %s: defined constant name */
 						__( 'This setting is not editable since it has been defined in wp-config.php via %s', 'authorizer' ),
 						"<code>define( 'AUTHORIZER_EMAIL_APPROVED_USERS_BODY', '...' );</code>"
 					)
@@ -382,7 +382,7 @@ class Login_Access extends \Authorizer\Singleton {
 		<small>
 			<?php
 			printf(
-				/* TRANSLATORS: 1: Shortcode for site name 2: Shortcode for site URL 3: Shortcode for user email */
+				/* translators: 1: Shortcode for site name 2: Shortcode for site URL 3: Shortcode for user email */
 				wp_kses( __( 'You can use %1$s, %2$s, and %3$s shortcodes.', 'authorizer' ), Helper::$allowed_html ),
 				'<b>[site_name]</b>',
 				'<b>[site_url]</b>',

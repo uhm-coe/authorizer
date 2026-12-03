@@ -220,7 +220,7 @@ class Ldap extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses_post(
 					sprintf(
-						/* TRANSLATORS: %s: filter name */
+						/* translators: %s: filter name */
 						__( 'This setting is not editable since it has been defined in the %s filter.', 'authorizer' ),
 						'<code>authorizer_ldap_user</code>'
 					)
@@ -236,7 +236,7 @@ class Ldap extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses_post(
 					sprintf(
-						/* TRANSLATORS: %s: defined constant name */
+						/* translators: %s: defined constant name */
 						__( 'This setting is not editable since it has been defined in wp-config.php via %s', 'authorizer' ),
 						"<code>define( 'AUTHORIZER_LDAP_USER', '...' );</code>"
 					)
@@ -256,7 +256,7 @@ class Ldap extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses(
 					sprintf(
-						/* TRANSLATORS: %s: Username wildcard */
+						/* translators: %s: Username wildcard */
 						__( 'Note: You can use the %s wildcard to bind as the username of the user logging in instead of a directory user service account.', 'authorizer' ),
 						'<strong>[username]</strong>'
 					), Helper::$allowed_html
@@ -268,7 +268,7 @@ class Ldap extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses(
 					sprintf(
-						/* TRANSLATORS: %s: Username wildcard */
+						/* translators: %s: Username wildcard */
 						__( 'Example: <strong>uid=%s,ou=people,dc=example,dc=edu</strong>.', 'authorizer' ),
 						'[username]'
 					), Helper::$allowed_html
@@ -303,7 +303,7 @@ class Ldap extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses_post(
 					sprintf(
-						/* TRANSLATORS: %s: filter name */
+						/* translators: %s: filter name */
 						__( 'This setting is not editable since it has been defined in the %s filter.', 'authorizer' ),
 						'<code>authorizer_ldap_password</code>'
 					)
@@ -319,7 +319,7 @@ class Ldap extends \Authorizer\Singleton {
 				<?php
 				echo wp_kses_post(
 					sprintf(
-						/* TRANSLATORS: %s: defined constant name */
+						/* translators: %s: defined constant name */
 						__( 'This setting is not editable since it has been defined in wp-config.php via %s', 'authorizer' ),
 						"<code>define( 'AUTHORIZER_LDAP_PASSWORD', '...' );</code>"
 					)

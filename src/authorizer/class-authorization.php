@@ -145,7 +145,7 @@ class Authorization extends Singleton {
 				// phpcs:ignore WordPress.Security.NonceVerification
 				$redirect_to = ! empty( $_REQUEST['redirect_to'] ) ? esc_url_raw( wp_unslash( $_REQUEST['redirect_to'] ) ) : home_url();
 				$page_title  = sprintf(
-					/* TRANSLATORS: %s: Name of blog */
+					/* translators: %s: Name of blog */
 					__( '%s - Access Restricted', 'authorizer' ),
 					get_bloginfo( 'name' )
 				);
@@ -533,13 +533,13 @@ class Authorization extends Singleton {
 								wp_mail(
 									$email,
 									sprintf(
-										/* TRANSLATORS: 1: User email 2: Name of site */
+										/* translators: 1: User email 2: Name of site */
 										__( 'Action required: Pending user %1$s at %2$s', 'authorizer' ),
 										$pending_user['email'],
 										$site_name
 									),
 									sprintf(
-										/* TRANSLATORS: 1: Name of site 2: URL of site 3: URL of authorizer */
+										/* translators: 1: Name of site 2: URL of site 3: URL of authorizer */
 										__( "A new user has tried to access the %1\$s site you manage at:\n%2\$s\n\nPlease log in to approve or deny their request:\n%3\$s\n", 'authorizer' ),
 										$site_name,
 										$site_url,
@@ -755,7 +755,7 @@ class Authorization extends Singleton {
 			);
 		} elseif ( 'message' === $auth_settings['access_redirect'] ) {
 			$page_title = sprintf(
-				/* TRANSLATORS: %s: Name of blog */
+				/* translators: %s: Name of blog */
 				__( '%s - Access Restricted', 'authorizer' ),
 				get_bloginfo( 'name' )
 			);

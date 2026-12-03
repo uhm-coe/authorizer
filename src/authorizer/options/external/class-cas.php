@@ -75,7 +75,7 @@ class Cas extends \Authorizer\Singleton {
 					<option value="<?php echo esc_attr( $server_num ); ?>" <?php selected( $auth_settings_option, strval( $server_num ) ); ?>>
 						<?php
 						echo esc_html( sprintf(
-							/* TRANSLATORS: CAS server number */
+							/* translators: CAS server number */
 							__( 'Immediately redirect to CAS server #%s', 'authorizer' ),
 							strval( $server_num )
 						) );
