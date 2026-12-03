@@ -43,6 +43,9 @@ use UnexpectedValueException;
 /**
  * Wrapper around Google Access Tokens which provides convenience functions.
  *
+ * **IMPORTANT**: Default endpoints on this class target the `googleapis.com` universe domain.
+ * {@see AccessToken::revoke()} is not supported outside of the default universe domain.
+ *
  * @experimental
  */
 class AccessToken
@@ -80,13 +83,15 @@ class AccessToken
     /**
      * Verifies an id token and returns the authenticated apiLoginTicket.
      * Throws an exception if the id token is not valid.
-     * The audience parameter can be used to control which id tokens are
-     * accepted.  By default, the id token must have been issued to this OAuth2 client.
+     * The `audience` option should be set to the expected recipient (for
+     * example, your OAuth2 client ID or target endpoint URL) to verify the
+     * token's `aud` claim. When omitted, audience validation is skipped.
      *
      * @param string $token The JSON Web Token to be verified.
      * @param array<mixed> $options [optional] {
      *     Configuration options.
-     *     @type string $audience The indended recipient of the token.
+     *     @type string $audience The intended recipient of the token. When
+     *        omitted, the `aud` claim is not verified.
      *     @type string $issuer The intended issuer of the token.
      *     @type string $cacheKey The cache key of the cached certs. Defaults to
      *        the sha1 of $certsLocation if provided, otherwise is set to
@@ -267,6 +272,9 @@ class AccessToken
     /**
      * Revoke an OAuth2 access token or refresh token. This method will revoke the current access
      * token, if a token isn't provided.
+     *
+     * **IMPORTANT**: This method is not supported outside of the default universe domain
+     * (`googleapis.com`) and always sends requests to `https://oauth2.googleapis.com/revoke`.
      *
      * @param string|array<mixed> $token The token (access token or a refresh token) that should be revoked.
      * @param array<mixed> $options [optional] Configuration options.

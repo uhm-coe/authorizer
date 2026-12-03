@@ -203,8 +203,8 @@ final class StreamHandler
             throw new RequestException('The stream handler cannot guarantee a multiplexed protocol; required multiplexing needs a cURL handler.', $request);
         }
 
-        if (\strpbrk($request->getMethod(), "\r\n\0") !== false) {
-            throw new RequestException('HTTP method must not contain a carriage return, line feed or NUL byte.', $request);
+        if (1 !== \preg_match('/^[a-zA-Z0-9\'`#$%&*+.^_|~!-]+$/D', $request->getMethod())) {
+            throw new RequestException('HTTP method must be a valid HTTP token.', $request);
         }
 
         $protocolVersion = $request->getProtocolVersion();
@@ -1011,6 +1011,11 @@ final class StreamHandler
 
         $uri = $this->resolveHost($request, $options);
 
+        // PHP before 7.4.4 can miss the header and add the URI credentials too.
+        if ($request->getHeader('Authorization') !== []) {
+            $uri = $uri->withUserInfo('');
+        }
+
         $contextResource = $this->createResource(
             static function () use ($context, $params) {
                 return \stream_context_create($context, $params);
@@ -1439,6 +1444,10 @@ final class StreamHandler
                     throw new RequestException('Request header fields must not contain a carriage return, line feed or NUL byte.', $request);
                 }
 
+                if (1 !== \preg_match('/^[a-zA-Z0-9\'`#$%&*+.^_|~!-]+$/D', (string) $name)) {
+                    throw new RequestException('Request header names must be valid HTTP tokens.', $request);
+                }
+
                 $headers .= "$name: $val\r\n";
             }
         }
@@ -1810,7 +1819,8 @@ final class StreamHandler
             if (!isset($context['http']['header'])) {
                 $context['http']['header'] = '';
             }
-            $context['http']['header'] .= "\r\nProxy-Authorization: {$parsed['auth']}";
+            // PHP only strips this line from a tunneled request if it is first.
+            $context['http']['header'] = "Proxy-Authorization: {$parsed['auth']}\r\n".$context['http']['header'];
         }
     }
 
@@ -1843,8 +1853,9 @@ final class StreamHandler
         $parsed = \parse_url(\strpos($url, '://') === false ? 'http://'.$url : $url);
         if (\is_array($parsed) && isset($parsed['host'])) {
             $port = $parsed['port'] ?? 1080;
-            $user = $parsed['user'] ?? '';
-            $pass = $parsed['pass'] ?? '';
+            // Each part is percent-decoded on its own, to match libcurl.
+            $user = \rawurldecode($parsed['user'] ?? '');
+            $pass = \rawurldecode($parsed['pass'] ?? '');
             $auth = ($user !== '' || $pass !== '') ? 'Basic '.\base64_encode("{$user}:{$pass}") : null;
 
             return [
