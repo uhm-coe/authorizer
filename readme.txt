@@ -1,8 +1,8 @@
 === Authorizer ===
 Contributors: figureone, the_magician, pkarjala, aargh-a-knot, elarequi, jojaba, slyraskal
 Tags: login, authentication, cas, ldap, oauth
-Stable tag: 3.17.3
 Tested up to: 7.2
+Stable tag: 3.17.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -63,6 +63,13 @@ WordPress user @2brx2b has contributed a helpful one here: [https://codegito.xyz
 12. Authorizer Option overridden by a Network Admin Option.
 
 == Changelog ==
+
+= 3.17.4 =
+* Released Fri Dec 4, 2026.
+* Tested up to WordPress 7.2.
+* Security hardening: deny email verification for OAuth2 (generic) providers that do not provide a unique subject claim ("sub"). Props [sting8k](https://patchstack.com/database/researchers/bf6022d0-89f6-43de-8d27-554fb4aea012) for the coordinated disclosure via patchstack!
+* Fix case of translator hint labels in code.
+* Upgrade composer dependencies: google/apiclient (v2.20.1 => v2.20.2); google/apiclient-services (v0.467.0 => v0.468.0); google/auth (v1.55.3 => v1.55.4); guzzlehttp/guzzle (8.5.2 => 8.6.2); guzzlehttp/promises (3.1.1 => 3.2.0); guzzlehttp/psr7 (3.5.1 => 3.6.0).
 
 = 3.17.3 =
 * Released Fri Nov 20, 2026.

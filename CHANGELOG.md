@@ -1,5 +1,12 @@
 # Changelog
 
+= 3.17.4 =
+* Released Fri Dec 4, 2026.
+* Tested up to WordPress 7.2.
+* Security hardening: deny email verification for OAuth2 (generic) providers that do not provide a unique subject claim ("sub"). Props [sting8k](https://patchstack.com/database/researchers/bf6022d0-89f6-43de-8d27-554fb4aea012) for the coordinated disclosure via patchstack!
+* Fix case of translator hint labels in code.
+* Upgrade composer dependencies: google/apiclient (v2.20.1 => v2.20.2); google/apiclient-services (v0.467.0 => v0.468.0); google/auth (v1.55.3 => v1.55.4); guzzlehttp/guzzle (8.5.2 => 8.6.2); guzzlehttp/promises (3.1.1 => 3.2.0); guzzlehttp/psr7 (3.5.1 => 3.6.0).
+
 = 3.17.3 =
 * Released Fri Nov 20, 2026.
 * Security fix: harden Google login AJAX handler (prevent any user A tricking user B into submitting user A's token and logging user B into user A's account). Props Rathnadeepan (HotWater) / HotWater-015 for the coordinated disclosure!
