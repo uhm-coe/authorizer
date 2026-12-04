@@ -1068,6 +1068,10 @@ class Authentication extends Singleton {
 				// required and "skip email verification" option has not been explicitly
 				// set.
 				if ( '1' !== $oauth2_require_verified_email && empty( $oauth2_dangerously_skip_email_verification ) ) {
+					if ( empty( $sub ) ) {
+						return new \WP_Error( 'oauth2_missing_sub_claim', __( '<strong>ERROR</strong>: The OAuth2 provider is missing the required subject claim ("sub").', 'authorizer' ) );
+					}
+
 					if ( empty( $email ) ) {
 						return new \WP_Error( 'oauth2_email_not_verified', __( '<strong>ERROR</strong>: Email address must be verified to log in.', 'authorizer' ) );
 					}
@@ -1123,10 +1127,11 @@ class Authentication extends Singleton {
 								$email
 							)
 						);
-					} elseif ( $verified_sub !== $sub ) {
-						// If the subject claim doesn't match the response, deny the login
-						// and delete the transients granting access (in case a legitimate
-						// user clicked the link in an email triggered by an impersonator).
+					} elseif ( empty( $verified_sub ) || $verified_sub !== $sub ) {
+						// If the subject claim is empty or doesn't match the response, deny
+						// the login and delete the transients granting access (in case a
+						// legitimate user clicked the link in an email triggered by an
+						// impersonator).
 						delete_transient( 'authorizer_oauth2_generic_url_for_' . $email );
 						delete_transient( 'authorizer_oauth2_generic_sub_for_' . $email );
 						return new \WP_Error( 'oauth2_email_not_verified', __( '<strong>ERROR</strong>: Email address must be verified to log in.', 'authorizer' ) );
