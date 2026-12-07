@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Authorizer en français\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/authorizer\n"
-"POT-Creation-Date: 2026-11-17 10:00+0100\n"
+"POT-Creation-Date: 2026-12-07 09:17+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: University of Hawaii <dcdc@hawaii.edu>\n"
 "Language-Team: Paul Ryan <paul.ryan@hawaii.edu>\n"
@@ -1662,8 +1662,7 @@ msgid "Add individual users to notify, if any"
 msgstr ""
 "Ajouter des utilisateurs/utilisatrices individuels à notifier, le cas échéant"
 
-#. TRANSLATORS: %s: number of users
-#: src/authorizer/class-ajax-endpoints.php:460
+#: src/authorizer/class-ajax-endpoints.php:419
 #: src/authorizer/options/class-access-lists.php:313
 #, php-format
 msgid "%s user"
@@ -1675,7 +1674,6 @@ msgstr[1] "%s utilisateurs/utilisatrices"
 msgid "<strong>ERROR</strong>: Incorrect username or password."
 msgstr "<strong>Erreur :</strong> Identifiant ou mot de passe incorrect."
 
-#. TRANSLATORS: 1: username 2: duration of lockout in seconds 3: duration of lockout as a phrase 4: lost password URL
 #: src/authorizer/class-authentication.php:112
 #: src/authorizer/class-authentication.php:130
 #, php-format
@@ -1693,7 +1691,7 @@ msgstr ""
 "passe\">Avez-vous perdu votre mot de passe ?</a>"
 
 #: src/authorizer/class-authentication.php:285
-#: src/authorizer/class-login-form.php:870
+#: src/authorizer/class-login-form.php:877
 msgid "<strong>ERROR</strong>: The username field is empty."
 msgstr "<strong>Erreur :</strong> L’identifiant n’est pas renseigné."
 
@@ -1717,26 +1715,25 @@ msgstr "<strong>Erreur :</strong> Cet ID de locataire n’est pas autorisé."
 #: src/authorizer/class-authentication.php:856
 #: src/authorizer/class-authentication.php:911
 #: src/authorizer/class-authentication.php:1063
-#: src/authorizer/class-authentication.php:1072
-#: src/authorizer/class-authentication.php:1132
-#: src/authorizer/class-authentication.php:1496
-#: src/authorizer/class-authentication.php:1505
-#: src/authorizer/class-authentication.php:1564
+#: src/authorizer/class-authentication.php:1076
+#: src/authorizer/class-authentication.php:1137
+#: src/authorizer/class-authentication.php:1501
+#: src/authorizer/class-authentication.php:1510
+#: src/authorizer/class-authentication.php:1569
 msgid "<strong>ERROR</strong>: Email address must be verified to log in."
 msgstr ""
 "<strong>Erreur :</strong> L’adresse électronique doit être vérifiée pour "
 "pouvoir se connecter."
 
 #: src/authorizer/class-authentication.php:891
-#: src/authorizer/class-authentication.php:1108
-#: src/authorizer/class-authentication.php:1540
+#: src/authorizer/class-authentication.php:1112
+#: src/authorizer/class-authentication.php:1545
 msgid "Action required: Verify your email address"
 msgstr "Action obligatoire : Vérifiez votre adresse électronique"
 
-#. TRANSLATORS: 1: Name of site 2: Site URL 3: Verification URL
 #: src/authorizer/class-authentication.php:894
-#: src/authorizer/class-authentication.php:1111
-#: src/authorizer/class-authentication.php:1543
+#: src/authorizer/class-authentication.php:1115
+#: src/authorizer/class-authentication.php:1548
 #, php-format
 msgid ""
 "Someone (hopefully you) signed into the website at:\n"
@@ -1763,10 +1760,9 @@ msgstr ""
 "Si vous n’avez pas essayé de vous connecter, ne cliquez pas sur ce lien ; "
 "quelqu’un essaye peut-être d’accéder à votre compte.\r\n"
 
-#. TRANSLATORS: Email
 #: src/authorizer/class-authentication.php:905
-#: src/authorizer/class-authentication.php:1122
-#: src/authorizer/class-authentication.php:1554
+#: src/authorizer/class-authentication.php:1126
+#: src/authorizer/class-authentication.php:1559
 #, php-format
 msgid ""
 "<strong>Email verification required</strong>: Please check your inbox (%s) "
@@ -1776,195 +1772,188 @@ msgstr ""
 "devriez avoir reçu un message de vérification sur votre boite de réception "
 "(%s), veuillez cliquer sur le lien pour finaliser la connexion."
 
-#: src/authorizer/class-authentication.php:1195
+#: src/authorizer/class-authentication.php:1072
+msgid ""
+"<strong>ERROR</strong>: The OAuth2 provider is missing the required subject "
+"claim (\"sub\")."
+msgstr ""
+"<strong>Erreur :</strong> Le fournisseur OAuth2 ne dispose pas du claim "
+"subject (sub)."
+
+#: src/authorizer/class-authentication.php:1200
 msgid "Email address does not match the allowed hosted domain"
 msgstr "L’adresse électronique ne correspond pas au domaine hébergé autorisé"
 
-#: src/authorizer/class-authentication.php:1200
+#: src/authorizer/class-authentication.php:1205
 msgid "<strong>ERROR</strong>: OAuth2 provider did not return a username."
 msgstr ""
 "<strong>Erreur :</strong> Le fournisseur OAuth2 n’a pas renvoyé "
 "d’identifiant."
 
-#: src/authorizer/class-authentication.php:1488
+#: src/authorizer/class-authentication.php:1493
 msgid "<strong>ERROR</strong>: OIDC provider did not return an email address."
 msgstr ""
 "<strong>Erreur :</strong> Le fournisseur OIDC n’a pas renvoyé d’adresse "
 "électronique."
 
-#: src/authorizer/class-authentication.php:1575
+#: src/authorizer/class-authentication.php:1580
 msgid "<strong>ERROR</strong>: Your email domain is not allowed to log in."
 msgstr ""
 "<strong>Erreur :</strong> Votre domaine n’est pas autorisé à se connecter."
 
-#: src/authorizer/class-authentication.php:1587
+#: src/authorizer/class-authentication.php:1592
 msgid "<strong>ERROR</strong>: OIDC provider did not return a username."
 msgstr ""
 "<strong>Erreur :</strong> Le fournisseur OIDC n’a pas renvoyé d’identifiant."
 
-#: src/authorizer/class-authentication.php:1621
-#: src/authorizer/class-authentication.php:1627
+#: src/authorizer/class-authentication.php:1626
+#: src/authorizer/class-authentication.php:1632
 msgid "OIDC authentication failed. Details:"
 msgstr "Authentification OIDC échouée. Détails :"
 
-#: src/authorizer/class-authentication.php:1633
+#: src/authorizer/class-authentication.php:1638
 msgid "<strong>ERROR</strong>: OIDC authentication failed."
 msgstr "<strong>Erreur :</strong> L’authentification OIDC a échoué."
 
-#: src/authorizer/class-authentication.php:1720
+#: src/authorizer/class-authentication.php:1723
 msgid "The authentication timestamp is too old, please try again."
 msgstr ""
 "L’horodatage de l’authentification est trop ancien, veuillez réessayer."
 
-#: src/authorizer/class-authentication.php:1723
-#: src/authorizer/class-authentication.php:1728
+#: src/authorizer/class-authentication.php:1726
+#: src/authorizer/class-authentication.php:1731
 msgid "Invalid Google credentials provided."
 msgstr "Identifiants Google fournis invalides."
 
-#: src/authorizer/class-authentication.php:1754
+#: src/authorizer/class-authentication.php:1757
 msgid "Google credentials do not match the allowed hosted domain"
 msgstr ""
 "Les informations d’authentification Google ne correspondent pas au domaine "
 "hébergé autorisé"
 
-#: src/authorizer/class-authentication.php:1855
-#: src/authorizer/class-authentication.php:1861
+#: src/authorizer/class-authentication.php:1858
+#: src/authorizer/class-authentication.php:1864
 msgid "CAS server returned an Authentication Exception. Details:"
 msgstr "Le serveur CAS a indiqué une erreur d’authentification. Détails :"
 
-#. TRANSLATORS: Current time
-#: src/authorizer/class-authentication.php:1994
+#: src/authorizer/class-authentication.php:1997
 #, php-format
 msgid "[%s] Attempting to authenticate via LDAP."
 msgstr "[%s] Tentative de connexion via LDAP."
 
-#: src/authorizer/class-authentication.php:2004
+#: src/authorizer/class-authentication.php:2007
 msgid "Failed: no LDAP Host(s) specified."
 msgstr "Échec : aucun hôte LDAP renseigné."
 
-#: src/authorizer/class-authentication.php:2015
+#: src/authorizer/class-authentication.php:2018
 msgid "Failed: no LDAP Search Base(s) specified."
 msgstr "Échec : aucune Base de recherche LDAP renseignée."
 
-#: src/authorizer/class-authentication.php:2054
+#: src/authorizer/class-authentication.php:2057
 msgid "Failed: empty username and password."
 msgstr "Échec : identifiant et mot de passe vides."
 
-#: src/authorizer/class-authentication.php:2062
+#: src/authorizer/class-authentication.php:2065
 msgid "Failed: empty username."
 msgstr "Échec : identifiant vide."
 
-#: src/authorizer/class-authentication.php:2064
+#: src/authorizer/class-authentication.php:2067
 msgid "You must provide a username or email."
 msgstr "Vous devez fournir un identifiant ou adresse électronique."
 
-#: src/authorizer/class-authentication.php:2068
+#: src/authorizer/class-authentication.php:2071
 msgid "Failed: empty password."
 msgstr "Échec : mot de passe vide."
 
-#: src/authorizer/class-authentication.php:2070
+#: src/authorizer/class-authentication.php:2073
 msgid "You must provide a password."
 msgstr "Vous devez fournir un mot de passe."
 
-#: src/authorizer/class-authentication.php:2076
+#: src/authorizer/class-authentication.php:2079
 msgid "Failed: php-ldap extension not installed."
 msgstr "Échec : l’extension php-ldap n’est pas installée."
 
-#. TRANSLATORS: LDAP Host
-#: src/authorizer/class-authentication.php:2107
+#: src/authorizer/class-authentication.php:2110
 #, php-format
 msgid "Warning: could not parse host %s with wp_parse_url()."
 msgstr "Attention : impossible d’analyser l’hôte %s avec wp_parse_url()."
 
-#. TRANSLATORS: LDAP Host
-#: src/authorizer/class-authentication.php:2133
+#: src/authorizer/class-authentication.php:2136
 #, php-format
 msgid "Warning: syntax check failed on host %s in ldap_connect()."
 msgstr ""
 "Attention : vérification échouée de la syntaxe de l’hôte %s dans "
 "ldap_connect()."
 
-#. TRANSLATORS: LDAP Host
-#: src/authorizer/class-authentication.php:2144
+#: src/authorizer/class-authentication.php:2147
 #, php-format
 msgid "Warning: unable to start TLS on host %s:"
 msgstr "Attention : impossible de démarrer TLS sur l’hôte %s :"
 
-#. TRANSLATORS: LDAP User DN
-#: src/authorizer/class-authentication.php:2198
+#: src/authorizer/class-authentication.php:2201
 #, php-format
 msgid "Performing bind as user logging in: %s."
 msgstr "Liaison avec l’utilisateur/utilisatrice se connectant : %s."
 
-#. TRANSLATORS: LDAP Host
-#: src/authorizer/class-authentication.php:2208
+#: src/authorizer/class-authentication.php:2211
 #, php-format
 msgid "Warning: unable to bind on host %1$s using directory user:"
 msgstr ""
 "Attention : Impossible de se lier à l’hôte %1$s avec l’utilisateur/"
 "utilisatrice de l’annuaire :"
 
-#. TRANSLATORS: LDAP User DN
-#: src/authorizer/class-authentication.php:2222
+#: src/authorizer/class-authentication.php:2225
 #, php-format
 msgid "Successful bind using LDAP user DN %s instead of directory user."
 msgstr ""
 "Lien effectué avec succès avec le DN de l’utilisateur LDAP %s au lieu d’un/"
 "une utilisateur/utilisatrice de service de l’annuaire."
 
-#. TRANSLATORS: LDAP User
-#: src/authorizer/class-authentication.php:2232
-#: src/authorizer/class-authentication.php:2379
+#: src/authorizer/class-authentication.php:2235
+#: src/authorizer/class-authentication.php:2382
 #, php-format
 msgid "Failed: password incorrect for LDAP user %s."
 msgstr ""
 "Échec : mot de passe incorrect pour l’utilisateur/utilisatrice LDAP %s."
 
-#. TRANSLATORS: LDAP Host
-#: src/authorizer/class-authentication.php:2245
+#: src/authorizer/class-authentication.php:2248
 #, php-format
 msgid "Connected to LDAP host %s."
 msgstr "Connecté à l’hôte LDAP %s."
 
-#: src/authorizer/class-authentication.php:2253
+#: src/authorizer/class-authentication.php:2256
 msgid "Failed: unable to connect to any LDAP host."
 msgstr "Échec : impossible de se connecter aux hôtes LDAP."
 
-#. TRANSLATORS: LDAP search filter
-#: src/authorizer/class-authentication.php:2314
+#: src/authorizer/class-authentication.php:2317
 #, php-format
 msgid "Using LDAP search filter: %s"
 msgstr "Utilisation du filtre de recherche LDAP : %s"
 
-#. TRANSLATORS: 1: LDAP user 2: LDAP search base
-#: src/authorizer/class-authentication.php:2329
+#: src/authorizer/class-authentication.php:2332
 #, php-format
 msgid "Found user %1$s in search base: %2$s"
 msgstr "Utilisateur/Utilisatrice %1$s trouvé dans la base de recherche : %2$s"
 
-#. TRANSLATORS: 1: LDAP user 2: LDAP search base
-#: src/authorizer/class-authentication.php:2334
+#: src/authorizer/class-authentication.php:2337
 #, php-format
 msgid "Failed to find user %1$s in %2$s. Trying next search base."
 msgstr ""
 "Impossible de trouver l’utilisateur/utilisatrice %1$s dans %2$s. Essai avec "
 "la base de recherche suivante."
 
-#. TRANSLATORS: LDAP User
-#: src/authorizer/class-authentication.php:2342
+#: src/authorizer/class-authentication.php:2345
 #, php-format
 msgid "Failed: no LDAP user %s found."
 msgstr "Échec : aucun/aucune utilisateur/utilisatrice LDAP %s trouvé."
 
-#. TRANSLATORS: 1: Current time 2: LDAP User 3: LDAP user email
-#: src/authorizer/class-authentication.php:2398
+#: src/authorizer/class-authentication.php:2401
 #, php-format
 msgid "[%1$s] Successfully authenticated user %2$s (%3$s) via LDAP."
 msgstr ""
 "[%1$s] Authentification LDAP réussie de l’utilisateur/utilisatrice %2$s "
 "(%3$s)."
 
-#. TRANSLATORS: %s: Name of blog
 #: src/authorizer/class-authorization.php:149
 #: src/authorizer/class-authorization.php:759
 #, php-format
@@ -1981,13 +1970,11 @@ msgstr "Retour"
 msgid "Invalid login attempted."
 msgstr "Tentative d’authentification invalide."
 
-#. TRANSLATORS: 1: User email 2: Name of site
 #: src/authorizer/class-authorization.php:537
 #, php-format
 msgid "Action required: Pending user %1$s at %2$s"
 msgstr "Action requise : Utilisateur/Utilisatrice %1$s en attente sur %2$s"
 
-#. TRANSLATORS: 1: Name of site 2: URL of site 3: URL of authorizer
 #: src/authorizer/class-authorization.php:543
 #, php-format
 msgid ""
@@ -2028,25 +2015,21 @@ msgstr "Utilisateurs/Utilisatrices bloqués"
 msgid "&mdash; No role for this site &mdash;"
 msgstr "&mdash; Aucun rôle pour ce site &mdash;"
 
-#. TRANSLATORS: %s: Custom OAuth2 label from authorizer options
-#. TRANSLATORS: %s: Custom OIDC label from authorizer options
-#. TRANSLATORS: %s: Custom CAS label from authorizer options
-#: src/authorizer/class-login-form.php:256
-#: src/authorizer/class-login-form.php:280
-#: src/authorizer/class-login-form.php:299
-#: src/authorizer/class-login-form.php:323
-#: src/authorizer/class-login-form.php:342
-#: src/authorizer/class-login-form.php:366
+#: src/authorizer/class-login-form.php:263
+#: src/authorizer/class-login-form.php:287
+#: src/authorizer/class-login-form.php:306
+#: src/authorizer/class-login-form.php:330
+#: src/authorizer/class-login-form.php:349
+#: src/authorizer/class-login-form.php:373
 #, php-format
 msgid "Sign in with %s"
 msgstr "S’authentifier avec %s"
 
-#: src/authorizer/class-login-form.php:392
+#: src/authorizer/class-login-form.php:399
 msgid "or"
 msgstr "ou"
 
-#. TRANSLATORS: 1: duration of lockout 2: username 3: ordinal number of invalid attempts
-#: src/authorizer/class-login-form.php:630
+#: src/authorizer/class-login-form.php:637
 #, php-format
 msgid ""
 "Authorizer lockout triggered for %1$s on user %2$s after the %3$s invalid "
@@ -2055,8 +2038,7 @@ msgstr ""
 "Authorizer a bloqué l’utilisateur/utilisatrice %2$s pour %1$s après %3$s "
 "essais invalides."
 
-#. TRANSLATORS: 1: duration of lockout 2: username 3: ordinal number of invalid attempts
-#: src/authorizer/class-login-form.php:633
+#: src/authorizer/class-login-form.php:640
 #, php-format
 msgid ""
 "Authorizer lockout triggered for %1$s on all non-existent user names after "
@@ -2095,13 +2077,11 @@ msgstr ""
 "Vous n’êtes actuellement pas autorisé à vous connecter à ce site. Si vous "
 "pensez que cela est une erreur, veuillez contacter votre administrateur⋅ice."
 
-#. TRANSLATORS: %s: Shortcode for name of site
 #: src/authorizer/class-options.php:429
 #, php-format
 msgid "Welcome to %s!"
 msgstr "Bienvenue sur %s !"
 
-#. TRANSLATORS: 1: Shortcode for user email 2: Shortcode for site name 3: Shortcode for site URL
 #: src/authorizer/class-options.php:436
 #, php-format
 msgid ""
@@ -2200,7 +2180,6 @@ msgstr ""
 msgid "Current Page"
 msgstr "Page courante"
 
-#. TRANSLATORS: 1: number of current page 2: number of total pages
 #: src/authorizer/options/class-access-lists.php:367
 #, php-format
 msgctxt "paging"
@@ -2294,7 +2273,6 @@ msgstr ""
 "par ligne. Laissez ce champ vide pour empêcher toute connexion avec des "
 "identifiants WordPress."
 
-#. TRANSLATORS: %s: filter name
 #: src/authorizer/options/class-advanced.php:153
 #: src/authorizer/options/class-login-access.php:148
 #: src/authorizer/options/class-login-access.php:210
@@ -2317,7 +2295,6 @@ msgid ""
 msgstr ""
 "Ce paramètre n’est pas modifiable car il a été configuré dans le filtre %s."
 
-#. TRANSLATORS: %s: defined constant name
 #: src/authorizer/options/class-advanced.php:169
 #: src/authorizer/options/class-login-access.php:164
 #: src/authorizer/options/class-login-access.php:226
@@ -2481,7 +2458,6 @@ msgstr ""
 msgid "You can use the <b>[site_name]</b> shortcode."
 msgstr "Vous pouvez utiliser le code court <b>[site_name]</b>."
 
-#. TRANSLATORS: 1: Shortcode for site name 2: Shortcode for site URL 3: Shortcode for user email
 #: src/authorizer/options/class-login-access.php:386
 #, php-format
 msgid "You can use %1$s, %2$s, and %3$s shortcodes."
@@ -2573,7 +2549,6 @@ msgstr "Activer l’authentification CAS"
 msgid "Off"
 msgstr "Désactivée"
 
-#. TRANSLATORS: CAS server number
 #: src/authorizer/options/external/class-cas.php:79
 #, php-format
 msgid "Immediately redirect to CAS server #%s"
@@ -2917,7 +2892,6 @@ msgstr ""
 msgid "Example:  cn=directory-user,ou=specials,dc=example,dc=edu"
 msgstr "Exemple : cn=directory-user,ou=specials,dc=example,dc=edu"
 
-#. TRANSLATORS: %s: Username wildcard
 #: src/authorizer/options/external/class-ldap.php:260
 #, php-format
 msgid ""
@@ -2928,7 +2902,6 @@ msgstr ""
 "liaison avec le nom d’utilisateur se connectant au lieu d’un compte de "
 "service de l’annuaire."
 
-#. TRANSLATORS: %s: Username wildcard
 #: src/authorizer/options/external/class-ldap.php:272
 #, php-format
 msgid "Example: <strong>uid=%s,ou=people,dc=example,dc=edu</strong>."
@@ -2975,7 +2948,6 @@ msgstr ""
 msgid "Enable OAuth2 Logins"
 msgstr "Activer l’authentification OAuth2"
 
-#. TRANSLATORS: OAuth2 server number
 #: src/authorizer/options/external/class-oauth2.php:92
 #, php-format
 msgid "Immediately redirect to OAuth2 server #%s"
@@ -3206,7 +3178,6 @@ msgstr ""
 msgid "Enable OIDC Logins"
 msgstr "Activer l’authentification OIDC"
 
-#. TRANSLATORS: OIDC server number
 #: src/authorizer/options/external/class-oidc.php:65
 #, php-format
 msgid "Immediately redirect to OIDC server #%s"
